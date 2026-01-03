@@ -37,7 +37,7 @@ const VoucherForm = ({ isOpen, onClose, isEditing, formData, errors, onChange, o
 
 // Component con hỗ trợ Input (chỉ dùng nội bộ file này)
 const InputGroup = ({ label, error, ...props }) => (
-  <div className="space-y-1">
+  <div className="space-y-1 text-left">
     <label className="text-sm text-gray-500 font-semibold">{label}</label>
     <input 
       {...props} 
